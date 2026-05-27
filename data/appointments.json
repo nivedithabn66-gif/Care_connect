@@ -1,0 +1,24 @@
+[
+  {
+    "id": "APP-1000",
+    "hospital_id": 1,
+    "hospital_name": "Apollo Central Hospital",
+    "department": "General Medicine",
+    "date": "2026-05-12",
+    "time": "10:00",
+    "reason": "",
+    "status": "confirmed",
+    "created_at": "2026-05-10T23:58:28.105806"
+  },
+  {
+    "id": "APP-1001",
+    "hospital_id": "25",
+    "hospital_name": "Banashankari Referral Hospital",
+    "department": "Cardiology",
+    "date": "2026-05-13",
+    "time": "10:00",
+    "reason": "",
+    "status": "confirmed",
+    "created_at": "2026-05-12T19:36:40.780624"
+  }
+]
